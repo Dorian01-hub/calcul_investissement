@@ -9,3 +9,4 @@ rsconnect::writeManifest(
   appPrimaryDoc = "app_finance.R",
   appMode = "shiny"
 )
+
